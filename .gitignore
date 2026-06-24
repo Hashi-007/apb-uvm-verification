@@ -1,0 +1,16 @@
+# Questa / ModelSim outputs
+work/
+transcript
+*.log
+*.wlf
+*.vstf
+*.ucdb
+modelsim.ini
+
+# Editor / OS noise
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+
